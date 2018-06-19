@@ -1,0 +1,1 @@
+Nesta versão fora adicionado o cálculo de bascara. 
