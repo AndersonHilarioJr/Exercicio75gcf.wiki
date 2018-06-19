@@ -1,0 +1,1 @@
+Esta versão apresenta os cálculos anteriores mais o cálculo de Pitágoras. 
